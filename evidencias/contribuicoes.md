@@ -6,23 +6,23 @@ Os arquivos desta proposta foram gerados com assistência de IA em branch de rev
 |---|---|---|---|---|---|
 | 0 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
 | 0 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 0 | Vitor Hugo Borck (GitHub a confirmar) | — | — | — | Pendente de comprovação |
+| 0 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
 | 0 | Quarto integrante — nome a confirmar (GitHub a confirmar) | — | — | — | Pendente de comprovação |
 | 1 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
 | 1 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 1 | Vitor Hugo Borck (GitHub a confirmar) | — | — | — | Pendente de comprovação |
+| 1 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
 | 1 | Quarto integrante — nome a confirmar (GitHub a confirmar) | — | — | — | Pendente de comprovação |
 | 2 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
 | 2 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 2 | Vitor Hugo Borck (GitHub a confirmar) | — | — | — | Pendente de comprovação |
+| 2 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
 | 2 | Quarto integrante — nome a confirmar (GitHub a confirmar) | — | — | — | Pendente de comprovação |
 | 3 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
 | 3 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 3 | Vitor Hugo Borck (GitHub a confirmar) | — | — | — | Pendente de comprovação |
+| 3 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
 | 3 | Quarto integrante — nome a confirmar (GitHub a confirmar) | — | — | — | Pendente de comprovação |
 | 4 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
 | 4 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 4 | Vitor Hugo Borck (GitHub a confirmar) | — | — | — | Pendente de comprovação |
+| 4 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
 | 4 | Quarto integrante — nome a confirmar (GitHub a confirmar) | — | — | — | Pendente de comprovação |
 
 Para material externo, registrar link, versão, decisão e evidência visual, preservando privacidade. Confirmar com professor como tratar checkpoints vencidos; não modificar datas do histórico.
