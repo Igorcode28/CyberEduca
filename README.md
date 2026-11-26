@@ -13,7 +13,7 @@ Equipe composta por quatro integrantes. Confirmar com o professor a composição
 |---|---|---|
 | Igor Galdino Novaes | [Igorcode28](https://github.com/Igorcode28) | A registrar |
 | Victor Hugo Bokerman | A confirmar | A registrar |
-| Vitor Hugo Borck | A confirmar | A registrar |
+| Vitor Hugo Borck | [vh-borck](https://github.com/vh-borck) | A registrar |
 | Quarto integrante — nome a confirmar | A confirmar | A registrar |
 
 ## Visualizar o protótipo
