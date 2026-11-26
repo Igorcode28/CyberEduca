@@ -1,15 +1,15 @@
 # Roteiro de apresentação — 10 minutos
 
-Proposta de roteiro, não afirmação de testes realizados. Substituir pendências por dados reais antes da defesa. Todos os cinco integrantes participam.
+Proposta de roteiro, não afirmação de testes realizados. Substituir pendências por dados reais antes da defesa. Todos os quatro integrantes da Equipe 4 participam. A divisão abaixo é sugerida, sujeita à confirmação da equipe.
 
 | Tempo | Quem | Assunto / demonstração |
 |---|---|---|
-| 0:00–1:00 | Integrante 1 | CyberEduca, dificuldade de reconhecer golpes e público |
-| 1:00–3:00 | Integrante 2 | Personas Mariana e Carlos, CERT.br/PF/Anatel, requisitos e escopo |
-| 3:00–5:00 | Integrante 3 | Sitemap, fluxo crítico e wireframes; por que menu e feedback |
-| 5:00–8:00 | Integrante 4 | Protótipo ao vivo, UI Kit, mobile e teclado |
-| 8:00–9:00 | Integrante 5 | Teste com P1/P2, obstáculos reais e melhoria documentada |
-| 9:00–10:00 | Integrante 1 + equipe | GitHub, contribuições, conclusão e limites |
+| 0:00–1:00 | Igor Galdino Novaes | CyberEduca, dificuldade de reconhecer golpes e público |
+| 1:00–3:00 | Victor Hugo Bokerman | Personas Mariana e Carlos, CERT.br/PF/Anatel, requisitos e escopo |
+| 3:00–5:00 | Vitor Hugo Borck | Sitemap, fluxo crítico e wireframes; por que menu e feedback |
+| 5:00–8:00 | Quarto integrante — nome a confirmar | Protótipo ao vivo, UI Kit, mobile e teclado |
+| 8:00–9:00 | Victor Hugo Bokerman | Teste com P1/P2, obstáculos reais e melhoria documentada |
+| 9:00–10:00 | Igor Galdino Novaes + equipe | GitHub, contribuições, conclusão e limites |
 
 ## Slides sugeridos
 1. Capa: CyberEduca, IHC & UX, nomes reais.
