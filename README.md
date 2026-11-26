@@ -1,28 +1,37 @@
-# CyberEduca
+# CyberEduca — Segurança digital para todos
 
-Projeto acadêmico Unisul — Front-end de um site de conscientização em cibersegurança
+Projeto acadêmico de IHC & UX — A3 2026.2 | Unisul
 
-## Sobre o projeto
+O CyberEduca é uma interface educativa para ajudar adolescentes, jovens e adultos a reconhecer golpes digitais, proteger contas e tomar decisões mais seguras. O objetivo é reduzir a dificuldade de compreender orientações técnicas, usando linguagem acessível, exemplos fictícios e um quiz com feedback explicativo.
 
-O CyberEduca é um projeto de desenvolvimento Front-end voltado à conscientização em cibersegurança. A proposta é criar um site educativo que ajude os usuários a compreender os riscos presentes na internet e aprender maneiras de proteger suas informações pessoais.
+## Equipe
+Preencher os cinco nomes e usuários GitHub reais antes da entrega; confirmar acesso de consulta do professor. Não há registro de autoria individual suficiente na versão anterior.
 
-A cibersegurança é importante para prevenir problemas como golpes virtuais, roubo de senhas, phishing, fraudes e vazamento de dados. Como muitas pessoas ainda têm dificuldades para reconhecer essas ameaças, o projeto busca apresentar informações de forma simples, acessível e organizada.
+| Integrante | Usuário GitHub | Contribuição e link da evidência |
+|---|---|---|
+| 1 — a confirmar | — | — |
+| 2 — a confirmar | — | — |
+| 3 — a confirmar | — | — |
+| 4 — a confirmar | — | — |
+| 5 — a confirmar | — | — |
 
-## Qual necessidade o projeto pretende atender?
+## Visualizar o protótipo
+1. Na branch desta proposta, use Code > Download ZIP e extraia os arquivos.
+2. Abra [src/index.html](src/index.html) em um navegador moderno (não é necessário servidor ou cadastro).
+3. Na página inicial, selecione Golpes e phishing, leia o exemplo fictício, inicie o quiz e veja as explicações e o resultado. Experimente também avançar sem responder, voltar, refazer e navegar por teclado.
+4. Para compartilhar com o professor, conceda acesso ao repositório e ao protótipo; não publique dados pessoais.
 
-O principal desafio é a dificuldade que muitos usuários encontram para identificar ameaças digitais e compreender como agir diante de situações suspeitas.
+## Documentação
+- Sprint 1: [Estratégia e escopo](1%20-%20estrategia%20%26%20escopo/estrategia-escopo.md) e [complemento comparativo](1%20-%20estrategia%20%26%20escopo/analise-comparativa.md).
+- Sprint 2: [Estrutura](02-estrutura/estrutura.md), [sitemap](02-estrutura/sitemap.svg), [fluxo](02-estrutura/fluxo.svg).
+- Sprint 3: [Esqueleto](03-esqueleto/esqueleto.md), [wireframes](03-esqueleto/wireframes.svg).
+- Sprint 4: [Superfície](04-superficie/superficie.md), [UI Kit](04-superficie/ui-kit.svg), [mockups](04-superficie/mockups.svg).
+- [Protocolo e resultados de validação](evidencias/testes-usabilidade.md), [decisões](evidencias/decisoes-ux.md) e [registro de contribuição](evidencias/contribuicoes.md).
+- [Roteiro de apresentação](apresentacao/roteiro.md).
 
-A proposta é desenvolver uma interface intuitiva que reúna conteúdos educativos, dicas de prevenção e exemplos práticos. Dessa forma, os usuários poderão aprender a reconhecer possíveis golpes, proteger suas contas e adotar hábitos mais seguros durante a navegação na internet.
+## Critérios de conclusão
+Fluxo educativo navegável, conteúdo confiável, interface responsiva, rótulos claros, feedback e acessibilidade; documentação e evidências versionadas. A implementação é um protótipo, não um detector de ameaças. Não coleta dados pessoais.
 
-## Qual será o resultado desenvolvido?
+**Estado:** proposta de design e implementação assistida por IA, para revisão e teste pela equipe. Não equivale a trabalho individual comprovado. Os testes com dois participantes externos, registro de melhorias observadas, revisão dos integrantes e confirmação de acessos continuam pendentes. Prazo final indicado no PDF: 03/12/2026.
 
-Será produzido um site educativo com página inicial, seções sobre segurança digital, conteúdos sobre golpes virtuais, proteção de senhas, privacidade e segurança nas redes sociais.
-
-O projeto também poderá incluir questionários interativos, exemplos fictícios de mensagens suspeitas e orientações práticas para reforçar o aprendizado. A interface será responsiva, adaptando-se a computadores, tablets e smartphones, com foco na clareza visual, na acessibilidade e na facilidade de navegação.
-
-## Quais critérios indicarão a conclusão do projeto?
-
-O projeto estará concluído quando o site apresentar uma interface funcional, organizada e responsiva, com navegação intuitiva e conteúdos educativos bem estruturados.
-
-A conclusão também será avaliada pelo funcionamento dos principais recursos, pela clareza das informações, pela apresentação visual e pela capacidade de proporcionar uma experiência de aprendizado acessível. O resultado deverá estar pronto para demonstração acadêmica, evidenciando os conhecimentos aplicados no desenvolvimento Front-end e a importância da conscientização em cibersegurança.
-```
+Fontes: [CERT.br](https://cartilha.cert.br/), [W3C/WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/), referências da Sprint 1.
