@@ -4,19 +4,20 @@ Projeto acadêmico de IHC & UX — A3 2026.2 | Unisul
 
 O CyberEduca é uma interface educativa para ajudar adolescentes, jovens e adultos a reconhecer golpes digitais, proteger contas e tomar decisões mais seguras. O objetivo é reduzir a dificuldade de compreender orientações técnicas, usando linguagem acessível, exemplos fictícios e um quiz com feedback explicativo.
 
-## Equipe
-Preencher os cinco nomes e usuários GitHub reais antes da entrega; confirmar acesso de consulta do professor. Não há registro de autoria individual suficiente na versão anterior.
+## Equipe 4
+Tema: Conscientização em Cibersegurança.
+
+Equipe composta por quatro integrantes. Confirmar com o professor a composição de quatro, considerando a orientação original de cinco, e o acesso de consulta ao repositório.
 
 | Integrante | Usuário GitHub | Contribuição e link da evidência |
 |---|---|---|
-| 1 — a confirmar | — | — |
-| 2 — a confirmar | — | — |
-| 3 — a confirmar | — | — |
-| 4 — a confirmar | — | — |
-| 5 — a confirmar | — | — |
+| Igor Galdino Novaes | [Igorcode28](https://github.com/Igorcode28) | A registrar |
+| Victor Hugo Bokerman | A confirmar | A registrar |
+| Vitor Hugo Borck | A confirmar | A registrar |
+| Quarto integrante — nome a confirmar | A confirmar | A registrar |
 
 ## Visualizar o protótipo
-1. Na branch desta proposta, use Code > Download ZIP e extraia os arquivos.
+1. Na branch principal (main), use Code > Download ZIP e extraia os arquivos.
 2. Abra [src/index.html](src/index.html) em um navegador moderno (não é necessário servidor ou cadastro).
 3. Na página inicial, selecione Golpes e phishing, leia o exemplo fictício, inicie o quiz e veja as explicações e o resultado. Experimente também avançar sem responder, voltar, refazer e navegar por teclado.
 4. Para compartilhar com o professor, conceda acesso ao repositório e ao protótipo; não publique dados pessoais.
