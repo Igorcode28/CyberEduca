@@ -14,7 +14,7 @@ Equipe composta por quatro integrantes. Confirmar com o professor a composição
 | Igor Galdino Novaes | [Igorcode28](https://github.com/Igorcode28) | Histórico associado à conta; ver registro | 
 | Victor Hugo Bokerman | A confirmar | A registrar |
 | Vitor Hugo Borck | [vh-borck](https://github.com/vh-borck) | A registrar |
-| Pedro Henrique Bortolotti Moraes | A confirmar | A registrar |
+| Pedro Henrique Bortolotti Moraes | [IkeMoraes](https://github.com/IkeMoraes) | A registrar |
 
 ## Visualizar o protótipo
 1. Na branch principal (main), use Code > Download ZIP e extraia os arquivos.
