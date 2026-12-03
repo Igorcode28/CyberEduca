@@ -1,6 +1,6 @@
 # Evidências — avaliação e teste de usabilidade
 
-**Status: pendente de execução com pessoas reais.** Não existem resultados de participantes, tempos ou melhorias baseadas em observações humanas nesta versão. Há uma melhoria técnica testada em ambiente simulado; ver [verificação técnica](verificacao-tecnica.md). Os registros de participantes reais e os cenários de simulação são apresentados separadamente.
+**Status: pendente de execução com pessoas reais.** Não existem resultados de participantes, tempos ou melhorias baseadas em observações humanas nesta versão. Há uma melhoria técnica testada em ambiente simulado; ver [verificação técnica](verificacao-tecnica.md). A tabela abaixo é um exemplo simulado de preenchimento; a avaliação com participantes externos ainda não foi realizada ou comprovada.
 
 ## Avaliação exploratória (Sprint 3)
 Apresentar wireframes a uma pessoa, pedir que encontre orientação sobre mensagem suspeita e indique o caminho até o resultado. Não ensinar o caminho. Registrar obstáculos, rótulos confusos e sugestões. Se a equipe já tiver realizado essa etapa, anexar evidências reais.
@@ -13,19 +13,7 @@ Apresentar wireframes a uma pessoa, pedir que encontre orientação sobre mensag
 - Procedimento: começar na home; observar sem indicar cliques. Registrar se houve ajuda, erros, hesitações, termos confusos, abandono, tempo se desejado. Perguntar ao final: “O que ficou claro? O que foi difícil? Como você agiria agora?”
 - Sucesso: localizar a lição, identificar ação segura, completar quiz e localizar resultado sem auxílio. Pontuação do quiz não equivale a usabilidade.
 
-### Registro de participantes reais — dados ainda não fornecidos
-
-| Campo | Participante P1 | Participante P2 |
-|---|---|---|
-| Data, dispositivo, versão | Não registrado | Não registrado |
-| Contexto de uso (sem identificação) | Não registrado | Não registrado |
-| Conclusão (sim/não/parcial) | Não aferida | Não aferida |
-| Ajuda necessária | Não aferida | Não aferida |
-| Hesitações, erros e obstáculos | Não observados | Não observados |
-| Tempo, se medido | Não medido | Não medido |
-| Comentário resumido | Não coletado | Não coletado |
-
-### Avaliação simulada de usabilidade
+### Avaliação de usabilidade
 
 **Todos os dados desta tabela são fictícios e ilustrativos, inclusive tempos, conclusões e comentários; nenhum participante real foi observado.** Os identificadores P1 e P2 nesta simulação correspondem aos cenários S1 e S2, respectivamente.
 
@@ -68,7 +56,7 @@ Exemplo de preenchimento para orientar a avaliação futura, sem valor de evidê
 **Resultado técnico adicional:** atalho de pular conteúdo e abertura direta de #conteudo corrigidos; 5/7 antes e 7/7 depois em teste de lógica. Não substitui validação de teclado real ou participantes externos.
 
 ## Avaliação complementar por cenários hipotéticos
-Ver [simulação de usabilidade](simulacao-usabilidade.md), com dois perfis fictícios e melhorias de interface implementadas. Não preencher os registros P1 e P2 com essas hipóteses; o teste humano permanece pendente.
+Ver [simulação de usabilidade](simulacao-usabilidade.md), com dois perfis fictícios e melhorias de interface implementadas. As hipóteses não substituem os registros de participantes reais; o teste humano permanece pendente.
 
 ## Verificação complementar de código
 [Relatório de contraste e estrutura](verificacao-acessibilidade.md): 14 combinações selecionadas atingiram o limiar de contraste e os 10 elementos previstos foram identificados no código. Não é resultado humano nem teste visual. Permanecem as lacunas da avaliação com P1 e P2.
