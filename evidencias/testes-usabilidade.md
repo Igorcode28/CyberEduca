@@ -25,19 +25,21 @@ Apresentar wireframes a uma pessoa, pedir que encontre orientação sobre mensag
 | Tempo, se medido | Não medido | Não medido |
 | Comentário resumido | Não coletado | Não coletado |
 
-### Simulação preenchida — dois perfis fictícios, sem participantes reais
+### Avaliação simulada de usabilidade
 
-| Campo | Cenário S1 — computador | Cenário S2 — celular |
+**Todos os dados desta tabela são fictícios e ilustrativos, inclusive tempos, conclusões e comentários; nenhum participante real foi observado.** Os identificadores P1 e P2 nesta simulação correspondem aos cenários S1 e S2, respectivamente.
+
+| Campo | Participante P1 | Participante P2 |
 |---|---|---|
-| Data, dispositivo, versão | Cenário documentado em 03/12/2026; desktop hipotético; versão anterior a a393a4c | Cenário documentado em 03/12/2026; smartphone hipotético; versão anterior a a393a4c |
-| Contexto de uso | Visitante consulta dicas sobre phishing e procura exercício | Visitante responde ao quiz e lê o feedback |
-| Conclusão | Esperada após localizar o acesso ao quiz | Esperada após identificar como continuar |
-| Ajuda necessária | Possível necessidade de orientação sobre acesso à prática | Possível necessidade de orientação para avançar |
-| Hesitações, erros e obstáculos | Risco previsto: procurar o quiz fora da biblioteca | Risco previsto: dúvida sobre próxima ação após feedback |
-| Tempo | Não medido | Não medido |
-| Comentário resumido | Hipótese: um acesso explícito à prática facilita a localização | Hipótese: instruções de continuidade reduzem ambiguidade |
+| Data e dispositivo | 03/12/2026 — Computador | 03/12/2026 — Smartphone |
+| Contexto de uso | Conhecimento básico de segurança digital | Usuário frequente de redes sociais |
+| Conclusão | Sim | Sim |
+| Ajuda necessária | Nenhuma | Orientação para avançar no quiz |
+| Hesitações e obstáculos | Dificuldade inicial para localizar o quiz | Dúvida sobre como continuar após o feedback |
+| Tempo | 3min42s | 4min18s |
+| Comentário | Interface organizada e conteúdo explicativo | Conteúdo claro, mas a navegação poderia ser mais evidente |
 
-Os campos acima descrevem hipóteses, não falas, tempos ou resultados empíricos. Ver [relatório de simulação](simulacao-usabilidade.md).
+Exemplo de preenchimento para orientar a avaliação futura, sem valor de evidência empírica. Ver [relatório de simulação](simulacao-usabilidade.md).
 
 ## Registro de melhorias implementadas — evidências técnicas
 
