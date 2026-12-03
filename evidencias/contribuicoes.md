@@ -45,3 +45,6 @@ Na revisão anterior a esta atualização, os 12 commits da main apareciam vincu
 | Pedro Henrique Bortolotti Moraes | aplicar teste P2 e executar reteste ou melhoria (#7) | registro real, antes/depois e commit/PR |
 
 Cada estudante deve confirmar sua atividade real; não atribuir contribuições a terceiros nem retroagir datas. Registrar as contribuições anteriores somente se houver artefatos, links ou evidências reais. A exigência de uma contribuição por sprint continua não comprovada.
+
+## Revisões propostas após simulação
+A atualização de interface e o relatório de cenários hipotéticos foram produzidos com assistência de IA, sem atribuição de autoria aos estudantes. Sugestão de verificação individual: Igor revisa documentação e links; Victor registra P1 real; Vitor verifica instruções/fluxo e propõe ajuste próprio; Pedro registra P2 real e reteste. Somente após executar a atividade cada pessoa vincula evidência de sua conta à Issue correspondente.

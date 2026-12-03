@@ -20,7 +20,7 @@ Proposta de roteiro, não afirmação de testes realizados. Substituir pendênci
 6. Wireframes: mostrar telas principais e prevenção de erro.
 7. Superfície e UI Kit: identidade, contraste e responsividade.
 8. Demonstração: Início → Golpes e phishing → Quiz → erro sem resposta → explicação → resultado.
-9. Validação: teste de lógica (5/7 → 7/7), correção de navegação e pendência dos dois testes externos.
+9. Validação: teste de lógica anterior (5/7 → 7/7), cenários hipotéticos S1/S2, melhorias reais de interface e pendência dos testes externos. Não atribuir dados de simulação a pessoas reais.
 10. Colaboração: links de Issues e commits dos integrantes; conclusão.
 
 ## Frases de apoio

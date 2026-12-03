@@ -45,3 +45,6 @@ Priorizar problemas que bloqueiam conclusão, depois os que geram erro ou esfor�
 | Contraste | conferir WCAG AA com ferramenta | a executar |
 
 **Resultado técnico adicional:** atalho de pular conteúdo e abertura direta de #conteudo corrigidos; 5/7 antes e 7/7 depois em teste de lógica. Não substitui validação de teclado real ou participantes externos.
+
+## Avaliação complementar por cenários hipotéticos
+Ver [simulação de usabilidade](simulacao-usabilidade.md), com dois perfis fictícios e melhorias de interface implementadas. Não preencher os registros P1 e P2 com essas hipóteses; o teste humano permanece pendente.

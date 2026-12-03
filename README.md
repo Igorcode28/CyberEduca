@@ -28,6 +28,7 @@ Equipe composta por quatro integrantes. Confirmar com o professor a composição
 - Sprint 3: [Esqueleto](03-esqueleto/esqueleto.md), [wireframes](03-esqueleto/wireframes.svg).
 - Sprint 4: [Superfície](04-superficie/superficie.md), [UI Kit](04-superficie/ui-kit.svg), [mockups](04-superficie/mockups.svg).
 - [Protocolo e resultados de validação](evidencias/testes-usabilidade.md), [decisões](evidencias/decisoes-ux.md) e [registro de contribuição](evidencias/contribuicoes.md).
+- [Simulação de usabilidade e melhorias implementadas](evidencias/simulacao-usabilidade.md) — cenários hipotéticos, não testes humanos.
 - [Verificação técnica e melhoria de navegação](evidencias/verificacao-tecnica.md).
 - [Roteiro de apresentação](apresentacao/roteiro.md).
 
