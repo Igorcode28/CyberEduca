@@ -2,28 +2,32 @@
 
 Os arquivos desta proposta foram gerados com assistência de IA em branch de revisão. Os commits desta branch não comprovam participação acadêmica individual dos quatro estudantes da Equipe 4. Cada membro deverá revisar, alterar ou produzir artefatos substantivos com sua própria conta, vincular a Issue e explicar a decisão. Não simular contribuições retroativas.
 
-| Sprint | Integrante/usuário real | Tarefa/Issue | Commit ou evidência versionada | Revisor | Estado |
+## Matriz de atividades propostas e referências existentes
+
+As tarefas e os revisores abaixo constituem uma divisão sugerida de revisão, não registros retroativos de execução ou aceite. Os links de arquivos servem como referência coletiva. Na linha de Igor, há também commits associados à conta Igorcode28; isso não confirma autoria humana exclusiva. Nenhum revisor listado foi confirmado.
+
+| Sprint | Integrante/usuário real | Tarefa proposta / Issue | Artefato de referência / evidência disponível | Revisor sugerido | Estado da autoria |
 |---|---|---|---|---|---|
-| 0 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
-| 0 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 0 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
-| 0 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 1 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
-| 1 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 1 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
-| 1 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 2 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
-| 2 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 2 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
-| 2 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 3 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
-| 3 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 3 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
-| 3 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 4 | Igor Galdino Novaes (@Igorcode28) | — | — | — | Pendente de comprovação |
-| 4 | Victor Hugo Bokerman (GitHub a confirmar) | — | — | — | Pendente de comprovação |
-| 4 | Vitor Hugo Borck (@vh-borck) | — | — | — | Pendente de comprovação |
-| 4 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | — | — | — | Pendente de comprovação |
+| 0 | Igor Galdino Novaes (@Igorcode28) | Organização inicial e README ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/README.md); [commit associado à conta](https://github.com/Igorcode28/CyberEduca/commit/1af71ad848651b1ff49a02ba970dbd645078b317) | Victor Hugo Bokerman — não confirmado | Conta associada; autoria humana não comprovada |
+| 0 | Victor Hugo Bokerman (GitHub a confirmar) | Revisar problema e identificação da equipe ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/README.md); sem commit individual identificado | Vitor Hugo Borck — não confirmado | Atividade proposta; execução não comprovada |
+| 0 | Vitor Hugo Borck (@vh-borck) | Revisar estrutura das pastas e Issues ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/evidencias/checklist-entrega.md); sem commit individual identificado | Pedro Henrique Bortolotti Moraes — não confirmado | Atividade proposta; execução não comprovada |
+| 0 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | Verificar acesso e instruções do protótipo ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/README.md); sem commit individual identificado | Igor Galdino Novaes — não confirmado | Atividade proposta; execução não comprovada |
+| 1 | Igor Galdino Novaes (@Igorcode28) | Revisar objetivos e escopo ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/1%20-%20estrategia%20%26%20escopo/estrategia-escopo.md); [commit associado à conta](https://github.com/Igorcode28/CyberEduca/commit/1eb0e56ebbece27c0dfa678961e20207c3342eaa) | Victor Hugo Bokerman — não confirmado | Conta associada; autoria humana não comprovada |
+| 1 | Victor Hugo Bokerman (GitHub a confirmar) | Revisar personas e necessidades ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/1%20-%20estrategia%20%26%20escopo/estrategia-escopo.md); sem commit individual identificado | Vitor Hugo Borck — não confirmado | Atividade proposta; execução não comprovada |
+| 1 | Vitor Hugo Borck (@vh-borck) | Revisar requisitos e limites ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/1%20-%20estrategia%20%26%20escopo/estrategia-escopo.md); sem commit individual identificado | Pedro Henrique Bortolotti Moraes — não confirmado | Atividade proposta; execução não comprovada |
+| 1 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | Conferir referências e comparação ([#4](https://github.com/Igorcode28/CyberEduca/issues/4)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/1%20-%20estrategia%20%26%20escopo/analise-comparativa.md); sem commit individual identificado | Igor Galdino Novaes — não confirmado | Atividade proposta; execução não comprovada |
+| 2 | Igor Galdino Novaes (@Igorcode28) | Revisar navegação e estados ([#5](https://github.com/Igorcode28/CyberEduca/issues/5)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/02-estrutura/estrutura.md); [commit associado à conta](https://github.com/Igorcode28/CyberEduca/commit/4a2aa414ec2415519d19ba2cd5e10403f088454d) | Victor Hugo Bokerman — não confirmado | Conta associada; autoria humana não comprovada |
+| 2 | Victor Hugo Bokerman (GitHub a confirmar) | Revisar cenários de uso ([#5](https://github.com/Igorcode28/CyberEduca/issues/5)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/02-estrutura/estrutura.md); sem commit individual identificado | Vitor Hugo Borck — não confirmado | Atividade proposta; execução não comprovada |
+| 2 | Vitor Hugo Borck (@vh-borck) | Revisar sitemap e fluxo crítico ([#5](https://github.com/Igorcode28/CyberEduca/issues/5)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/02-estrutura/fluxo.svg); sem commit individual identificado | Pedro Henrique Bortolotti Moraes — não confirmado | Atividade proposta; execução não comprovada |
+| 2 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | Revisar retorno e alternativas ([#5](https://github.com/Igorcode28/CyberEduca/issues/5)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/02-estrutura/estrutura.md); sem commit individual identificado | Igor Galdino Novaes — não confirmado | Atividade proposta; execução não comprovada |
+| 3 | Igor Galdino Novaes (@Igorcode28) | Revisar hierarquia e componentes ([#2](https://github.com/Igorcode28/CyberEduca/issues/2)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/03-esqueleto/esqueleto.md); [commit associado à conta](https://github.com/Igorcode28/CyberEduca/commit/67fc4abc863ff3ae2408e924235c1126aac3d112) | Victor Hugo Bokerman — não confirmado | Conta associada; autoria humana não comprovada |
+| 3 | Victor Hugo Bokerman (GitHub a confirmar) | Revisar avaliação heurística ([#2](https://github.com/Igorcode28/CyberEduca/issues/2)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/03-esqueleto/esqueleto.md); sem commit individual identificado | Vitor Hugo Borck — não confirmado | Atividade proposta; execução não comprovada |
+| 3 | Vitor Hugo Borck (@vh-borck) | Revisar wireframes e decisões ([#2](https://github.com/Igorcode28/CyberEduca/issues/2)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/03-esqueleto/wireframes.svg); sem commit individual identificado | Pedro Henrique Bortolotti Moraes — não confirmado | Atividade proposta; execução não comprovada |
+| 3 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | Revisar prevenção de erros ([#2](https://github.com/Igorcode28/CyberEduca/issues/2)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/03-esqueleto/esqueleto.md); sem commit individual identificado | Igor Galdino Novaes — não confirmado | Atividade proposta; execução não comprovada |
+| 4 | Igor Galdino Novaes (@Igorcode28) | Revisar protótipo e documentação final ([#6](https://github.com/Igorcode28/CyberEduca/issues/6)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/04-superficie/superficie.md); [commit associado à conta](https://github.com/Igorcode28/CyberEduca/commit/45ccb855ea412621f622eee37d337fbb508083a4) | Victor Hugo Bokerman — não confirmado | Conta associada; autoria humana não comprovada |
+| 4 | Victor Hugo Bokerman (GitHub a confirmar) | Aplicar teste externo P1 ([#7](https://github.com/Igorcode28/CyberEduca/issues/7)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/evidencias/testes-usabilidade.md); sem commit individual identificado | Vitor Hugo Borck — não confirmado | Atividade proposta; execução não comprovada |
+| 4 | Vitor Hugo Borck (@vh-borck) | Revisar acessibilidade e fluxo do quiz ([#6](https://github.com/Igorcode28/CyberEduca/issues/6)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/evidencias/verificacao-acessibilidade.md); sem commit individual identificado | Pedro Henrique Bortolotti Moraes — não confirmado | Atividade proposta; execução não comprovada |
+| 4 | Pedro Henrique Bortolotti Moraes (GitHub a confirmar) | Aplicar teste P2 e verificar melhoria ([#7](https://github.com/Igorcode28/CyberEduca/issues/7)) | [Artefato](https://github.com/Igorcode28/CyberEduca/blob/main/evidencias/testes-usabilidade.md); sem commit individual identificado | Igor Galdino Novaes — não confirmado | Atividade proposta; execução não comprovada |
 
 Para material externo, registrar link, versão, decisão e evidência visual, preservando privacidade. Confirmar com professor como tratar checkpoints vencidos; não modificar datas do histórico.
 
