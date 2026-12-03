@@ -1,6 +1,6 @@
 # Evidências — avaliação e teste de usabilidade
 
-**Status: pendente de execução com pessoas reais.** Não existem resultados de participantes, tempos ou melhorias observadas nesta versão. Os registros abaixo são modelos, não dados coletados.
+**Status: pendente de execução com pessoas reais.** Não existem resultados de participantes, tempos ou melhorias baseadas em observações humanas nesta versão. Há uma melhoria técnica testada em ambiente simulado; ver [verificação técnica](verificacao-tecnica.md). Os registros abaixo são modelos, não dados coletados.
 
 ## Avaliação exploratória (Sprint 3)
 Apresentar wireframes a uma pessoa, pedir que encontre orientação sobre mensagem suspeita e indique o caminho até o resultado. Não ensinar o caminho. Registrar obstáculos, rótulos confusos e sugestões. Se a equipe já tiver realizado essa etapa, anexar evidências reais.
@@ -33,13 +33,15 @@ Priorizar problemas que bloqueiam conclusão, depois os que geram erro ou esfor�
 ## Roteiro de verificação técnica (não substitui participantes)
 | Caso | Resultado esperado | Status |
 |---|---|---|
-| Abrir index.html offline | home e menu visíveis | a executar |
-| Abrir cada tema | lição e retorno | a executar |
-| Verificar sem selecionar | aviso textual, sem avançar | a executar |
-| Alternativa certa e errada | explicação coerente | a executar |
-| Três questões | resultado e revisão | a executar |
-| Refazer | reinício | a executar |
+| Abrir index.html offline | home e menu visíveis | Navegador bloqueado no ambiente; executar manualmente |
+| Abrir cada tema | lição e retorno | PASS em DOM simulado |
+| Verificar sem selecionar | aviso textual, sem avançar | PASS em DOM simulado |
+| Alternativa certa e errada | explicação coerente | PASS em DOM simulado |
+| Três questões | resultado e revisão | PASS em DOM simulado |
+| Refazer | reinício | PASS em DOM simulado |
 | Teclado Tab/Enter/setas | foco visível e controles operáveis | a executar |
 | 360px e 1280px, zoom 200% | sem corte horizontal crítico | a executar |
 | Leitor de tela | rótulos, títulos, feedback compreensíveis | a executar |
 | Contraste | conferir WCAG AA com ferramenta | a executar |
+
+**Resultado técnico adicional:** atalho de pular conteúdo e abertura direta de #conteudo corrigidos; 5/7 antes e 7/7 depois em teste de lógica. Não substitui validação de teclado real ou participantes externos.

@@ -11,10 +11,10 @@ Equipe composta por quatro integrantes. Confirmar com o professor a composição
 
 | Integrante | Usuário GitHub | Contribuição e link da evidência |
 |---|---|---|
-| Igor Galdino Novaes | [Igorcode28](https://github.com/Igorcode28) | A registrar |
+| Igor Galdino Novaes | [Igorcode28](https://github.com/Igorcode28) | Histórico associado à conta; ver registro | 
 | Victor Hugo Bokerman | A confirmar | A registrar |
 | Vitor Hugo Borck | [vh-borck](https://github.com/vh-borck) | A registrar |
-| Quarto integrante — nome a confirmar | A confirmar | A registrar |
+| Pedro Henrique Bortolotti Moraes | A confirmar | A registrar |
 
 ## Visualizar o protótipo
 1. Na branch principal (main), use Code > Download ZIP e extraia os arquivos.
@@ -28,11 +28,12 @@ Equipe composta por quatro integrantes. Confirmar com o professor a composição
 - Sprint 3: [Esqueleto](03-esqueleto/esqueleto.md), [wireframes](03-esqueleto/wireframes.svg).
 - Sprint 4: [Superfície](04-superficie/superficie.md), [UI Kit](04-superficie/ui-kit.svg), [mockups](04-superficie/mockups.svg).
 - [Protocolo e resultados de validação](evidencias/testes-usabilidade.md), [decisões](evidencias/decisoes-ux.md) e [registro de contribuição](evidencias/contribuicoes.md).
+- [Verificação técnica e melhoria de navegação](evidencias/verificacao-tecnica.md).
 - [Roteiro de apresentação](apresentacao/roteiro.md).
 
 ## Critérios de conclusão
 Fluxo educativo navegável, conteúdo confiável, interface responsiva, rótulos claros, feedback e acessibilidade; documentação e evidências versionadas. A implementação é um protótipo, não um detector de ameaças. Não coleta dados pessoais.
 
-**Estado:** proposta de design e implementação assistida por IA, para revisão e teste pela equipe. Não equivale a trabalho individual comprovado. Os testes com dois participantes externos, registro de melhorias observadas, revisão dos integrantes e confirmação de acessos continuam pendentes. Prazo final indicado no PDF: 03/12/2026.
+**Estado:** proposta de design e implementação assistida por IA, para revisão e teste pela equipe. Não equivale a trabalho individual comprovado. Verificação técnica de lógica: 7/7 após correção de navegação. Testes com dois participantes externos, melhoria baseada nas observações, revisão individual e confirmação de acessos continuam pendentes. Prazo final indicado no PDF: 03/12/2026.
 
 Fontes: [CERT.br](https://cartilha.cert.br/), [W3C/WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/), referências da Sprint 1.
