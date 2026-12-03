@@ -48,3 +48,6 @@ Cada estudante deve confirmar sua atividade real; não atribuir contribuições 
 
 ## Revisões propostas após simulação
 A atualização de interface e o relatório de cenários hipotéticos foram produzidos com assistência de IA, sem atribuição de autoria aos estudantes. Sugestão de verificação individual: Igor revisa documentação e links; Victor registra P1 real; Vitor verifica instruções/fluxo e propõe ajuste próprio; Pedro registra P2 real e reteste. Somente após executar a atividade cada pessoa vincula evidência de sua conta à Issue correspondente.
+
+## Conferência de encerramento
+Na versão a393a4c, a main possuía 14 commits associados à conta Igorcode28. Os usuários GitHub de Victor Hugo Bokerman e Pedro Henrique Bortolotti Moraes não foram informados. A equipe pode vincular trabalhos anteriores reais ou novas revisões próprias, com data e evidência; não se confirma autoria individual por atribuição de uma tarefa.

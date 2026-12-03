@@ -39,3 +39,6 @@ Início → Aprender → Golpes e phishing → ler sinais e exemplo → iniciar 
 
 ## Decisões
 Agrupar por tema reduz busca; menu previsível reduz memorização; progressão e feedback imediato reduzem incerteza; exemplos fictícios evitam exposição a links reais. Validação com usuários ainda pendente.
+
+## Atualização da navegação
+A biblioteca Aprender agora possui um acesso adicional ao quiz (“Praticar no quiz”). A orientação anterior à seleção e o texto contextual após a resposta tornam explícito como continuar. Ver [alteração versionada](https://github.com/Igorcode28/CyberEduca/commit/a393a4c3aa3a661438845f3b32f449df3c2678c9) e [cenários hipotéticos](../evidencias/simulacao-usabilidade.md). O sitemap e fluxo continuam representando a arquitetura; os caminhos alternativos de acesso ao quiz estão descritos neste documento.

@@ -26,3 +26,6 @@ Revisão heurística dos wireframes propostos, a confirmar em navegador e em ava
 | Consistência | rótulos diferentes para mesma ação | repetir Aprender, Quiz e Verificar resposta |
 
 Esses são achados analíticos, não observações de participantes. Aplicar tarefa exploratória: encontrar lição e identificar sinal suspeito; registrar conclusão, hesitações e erros no [protocolo](../evidencias/testes-usabilidade.md). A avaliação inicial com usuário ainda não foi realizada.
+
+## Rastreabilidade da inspeção
+Os riscos de navegação e de avanço sem resposta foram relacionados à [verificação de lógica anterior](../evidencias/verificacao-tecnica.md). As mudanças posteriores de clareza estão documentadas em [simulação](../evidencias/simulacao-usabilidade.md) e [inspeção de código](../evidencias/verificacao-acessibilidade.md). Não constituem avaliação exploratória com usuário real.

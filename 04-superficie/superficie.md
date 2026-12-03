@@ -29,3 +29,6 @@ No desktop, cartões em colunas; no mobile, empilhados; menu quebra sem esconder
 
 ## Validação
 O teste com participantes externos e as mudanças baseadas nas observações permanecem pendentes; seguir [protocolo](../evidencias/testes-usabilidade.md). As decisões de inspeção não substituem evidência real. A equipe deve guardar a versão anterior e posterior de pelo menos uma alteração real, com justificativa e links de commits.
+
+## Verificação complementar
+A análise estática do CSS confirmou 14/14 combinações de contraste selecionadas acima dos respectivos limiares; a inspeção identificou 10/10 elementos estruturais previstos. Ver [relatório com valores e limites](../evidencias/verificacao-acessibilidade.md). Isso não equivale a conformidade WCAG integral.

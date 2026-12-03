@@ -48,3 +48,6 @@ Priorizar problemas que bloqueiam conclusão, depois os que geram erro ou esfor�
 
 ## Avaliação complementar por cenários hipotéticos
 Ver [simulação de usabilidade](simulacao-usabilidade.md), com dois perfis fictícios e melhorias de interface implementadas. Não preencher os registros P1 e P2 com essas hipóteses; o teste humano permanece pendente.
+
+## Verificação complementar de código
+[Relatório de contraste e estrutura](verificacao-acessibilidade.md): 14 combinações selecionadas atingiram o limiar de contraste e os 10 elementos previstos foram identificados no código. Não é resultado humano nem teste visual. Permanecem as lacunas da avaliação com P1 e P2.

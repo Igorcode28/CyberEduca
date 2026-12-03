@@ -30,11 +30,13 @@ Equipe composta por quatro integrantes. Confirmar com o professor a composição
 - [Protocolo e resultados de validação](evidencias/testes-usabilidade.md), [decisões](evidencias/decisoes-ux.md) e [registro de contribuição](evidencias/contribuicoes.md).
 - [Simulação de usabilidade e melhorias implementadas](evidencias/simulacao-usabilidade.md) — cenários hipotéticos, não testes humanos.
 - [Verificação técnica e melhoria de navegação](evidencias/verificacao-tecnica.md).
+- [Verificação complementar de contraste e estrutura](evidencias/verificacao-acessibilidade.md).
+- [Checklist consolidado da entrega](evidencias/checklist-entrega.md).
 - [Roteiro de apresentação](apresentacao/roteiro.md).
 
 ## Critérios de conclusão
 Fluxo educativo navegável, conteúdo confiável, interface responsiva, rótulos claros, feedback e acessibilidade; documentação e evidências versionadas. A implementação é um protótipo, não um detector de ameaças. Não coleta dados pessoais.
 
-**Estado:** proposta de design e implementação assistida por IA, para revisão e teste pela equipe. Não equivale a trabalho individual comprovado. Verificação técnica de lógica: 7/7 após correção de navegação. Testes com dois participantes externos, melhoria baseada nas observações, revisão individual e confirmação de acessos continuam pendentes. Prazo final indicado no PDF: 03/12/2026.
+**Estado:** proposta de design e implementação assistida por IA, para revisão e teste pela equipe. Não equivale a trabalho individual comprovado. Verificação técnica de lógica anterior: 7/7 após correção de navegação; inspeção estática atual: 14/14 combinações de contraste e 10/10 verificações de presença. Testes com dois participantes externos, melhoria baseada nas observações, revisão individual e confirmação de acessos continuam pendentes. Prazo final indicado no PDF: 03/12/2026.
 
 Fontes: [CERT.br](https://cartilha.cert.br/), [W3C/WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/), referências da Sprint 1.
